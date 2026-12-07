@@ -1,0 +1,73 @@
+body {
+    background-color: #0889f5;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px 5%;
+}
+ .topp {
+    display: flex;
+    align-items: center;
+    }
+
+.logo {
+    width: 120px;
+    
+}
+
+nav {
+    margin-left: auto;
+    margin-bottom: 0;
+}
+
+a {
+    color: white;
+}
+
+.meny {
+    margin-left: 12px;
+    text-decoration: none;
+}
+
+.innhold {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.profilbilde {
+    width: 300px;
+    display: flex;
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.prosjektlenke {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.prosjektbilde {
+    width: 45%;
+    max-width: 300px;
+    height: 175px;
+    object-fit: contain;
+    background-color: white;
+}
+
+.prosjektknapp {
+    display: inline-block;
+    background-color: white;
+    color: #006dcc;
+    padding: 8px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+

@@ -1,0 +1,124 @@
+body {
+font-family: calibri;
+margin: 0;
+}
+
+header {
+background-color: #94BEE6;
+padding: 30px;
+
+display: flex;
+justify-content: space-between
+}
+
+header img {
+width: 100px;
+}
+
+nav {
+display: flex;
+gap: 30px;
+font-size:x-large;
+}
+
+nav a {
+color: black;
+}
+
+main {
+width: 80%;
+margin: auto;
+}
+
+.forside {
+display: flex;
+gap: 40px;
+margin-top: 40px;
+}
+
+.forside img {
+width: 180px;
+}
+
+.trening {
+display: flex;
+gap: 40px;
+margin-top: 50px;
+}
+
+.trening div {
+width: 30%;
+}
+
+.galleri {
+display: flex;
+gap: 40px;
+margin-top: 30px;
+}
+
+.galleri img {
+width: 200px;
+margin: 10px;
+}
+
+.info {
+display: flex;
+gap: 40px;
+margin-top: 30px;
+}
+
+.info div {
+width: 20%;
+}
+
+.info div:first-child {
+width: 50%;
+}
+
+
+.kontakt {
+display: flex;
+gap: 50px;
+}
+
+.tekst {
+width: 40%;
+}
+
+.steder {
+width: 60%;
+}
+
+.steder img {
+width: 45%;
+margin: 5px;
+}
+
+.info div {
+background-color: #94BEE6;
+padding: 30px;
+border-radius: 10px;
+}
+
+.kart {
+width: 100%;
+}
+
+.kart iframe {
+width: 100%;
+height: 300px;
+border: 0;
+}
+
+@media (max-width: 700px){
+.content-figure {
+    flex-direction: column;
+}
+}
+
+.kontakt {
+background-color: #94BEE6;
+padding: 30px;
+border-radius: 10px;
+}
+
