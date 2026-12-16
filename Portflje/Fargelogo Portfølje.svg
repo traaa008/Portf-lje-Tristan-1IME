@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 841.89 595.28">
+  <!-- Generator: Adobe Illustrator 30.8.2, SVG Export Plug-In . SVG Version: 2.1.4 Build 7)  -->
+  <defs>
+    <style>
+      .st0, .st1, .st2, .st3 {
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+      }
+
+      .st0, .st1, .st3 {
+        stroke: #231f20;
+      }
+
+      .st0, .st4 {
+        fill: #ffd122;
+      }
+
+      .st1, .st5 {
+        fill: #222;
+      }
+
+      .st2 {
+        fill: blue;
+        stroke: blue;
+      }
+
+      .st3 {
+        fill: none;
+      }
+    </style>
+  </defs>
+  <path class="st4" d="M211.88,162.75"/>
+  <line class="st3" x1="347.5" y1="457.92" x2="347.5" y2="307.37"/>
+  <line class="st3" x1="347.5" y1="456.92" x2="438.43" y2="456.92"/>
+  <path class="st1" d="M347.5,307.38c30.31-16.88,60.62-33.76,90.93-50.65v50.65"/>
+  <path class="st0" d="M501.88,204H241.88h260Z"/>
+  <line class="st3" x1="438.43" y1="456.92" x2="438.43" y2="256.73"/>
+  <rect class="st5" x="347.5" y="307.37" width="90.93" height="150.55"/>
+  <path class="st0" d="M343.75,290.25"/>
+  <polyline class="st1" points="501.88 204 488.48 210.99 245.62 210.99 488.48 210.99 344.2 290.25 343.3 262.59 273.75 262.59 343.3 262.59 273.3 262.59 241.88 204"/>
+  <polyline class="st2" points="438.43 256.73 518.59 204 529.81 204 438.43 268.12 529.81 204 598.75 204 562.17 275.25 438.43 275.25"/>
+</svg>
