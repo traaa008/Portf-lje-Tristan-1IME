@@ -122,11 +122,11 @@ padding: 30px;
 border-radius: 10px;
 }
 
-.prosjektknapp {
+.tilbakeknapp {
     display: inline-block;
     background-color: white;
-    color: #006dcc;
-    padding: 8px 22px;
+    color: #0889f5;
+    padding: 10px 20px;
     border-radius: 5px;
     text-decoration: none;
 }
