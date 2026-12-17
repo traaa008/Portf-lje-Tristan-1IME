@@ -122,3 +122,12 @@ padding: 30px;
 border-radius: 10px;
 }
 
+.prosjektknapp {
+    display: inline-block;
+    background-color: white;
+    color: #006dcc;
+    padding: 8px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
