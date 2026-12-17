@@ -75,3 +75,10 @@ a {
     text-decoration: none;
 }
 
+footer {
+    background-color: #0673cc;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
